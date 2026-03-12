@@ -1,0 +1,2 @@
+com.cczn.pms.framework.idempotent.config.YudaoIdempotentConfiguration
+com.cczn.pms.framework.lock4j.config.YudaoLock4jConfiguration

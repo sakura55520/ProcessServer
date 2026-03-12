@@ -1,0 +1,2 @@
+com.cczn.pms.framework.datasource.config.YudaoDataSourceAutoConfiguration
+com.cczn.pms.framework.mybatis.config.YudaoMybatisAutoConfiguration

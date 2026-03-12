@@ -1,0 +1,2 @@
+com.cczn.pms.framework.quartz.config.YudaoQuartzAutoConfiguration
+com.cczn.pms.framework.quartz.config.YudaoAsyncAutoConfiguration

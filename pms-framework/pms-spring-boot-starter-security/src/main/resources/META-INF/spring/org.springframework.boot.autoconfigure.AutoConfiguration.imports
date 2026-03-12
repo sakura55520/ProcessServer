@@ -1,0 +1,2 @@
+com.cczn.pms.framework.security.config.PmsSecurityAutoConfiguration
+com.cczn.pms.framework.security.config.PmsWebSecurityConfigurerAdapter

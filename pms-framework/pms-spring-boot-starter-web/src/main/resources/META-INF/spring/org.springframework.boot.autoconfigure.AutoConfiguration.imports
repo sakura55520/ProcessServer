@@ -1,0 +1,5 @@
+com.cczn.pms.framework.apilog.config.PmsApiLogAutoConfiguration
+com.cczn.pms.framework.jackson.config.YudaoJacksonAutoConfiguration
+com.cczn.pms.framework.swagger.config.YudaoSwaggerAutoConfiguration
+com.cczn.pms.framework.web.config.PmsWebAutoConfiguration
+com.cczn.pms.framework.xss.config.PmsXssAutoConfiguration

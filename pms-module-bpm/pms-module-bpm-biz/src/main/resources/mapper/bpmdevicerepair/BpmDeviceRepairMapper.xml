@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.cczn.pms.module.bpm.dal.mysql.bpmdevicerepair.BpmDeviceRepairMapper">
+
+    <!--
+        一般情况下，尽可能使用 Mapper 进行 CRUD 增删改查即可。
+        无法满足的场景，例如说多表关联查询，才使用 XML 编写 SQL。
+        代码生成器暂时只生成 Mapper XML 文件本身，更多推荐 MybatisX 快速开发插件来生成查询。
+        文档可见：https://www.iocoder.cn/MyBatis/x-plugins/
+     -->
+    <resultMap id="completedMap" type="com.cczn.pms.module.bpm.controller.admin.bpmdevicerepair.vo.BpmDeviceRepairEqpIdVO">
+        <result column="process_instance_id" property="processInstanceId"/>
+        <result column="reason" property="reason"/>
+        <result column="create_time" property="createTime"/>
+        <result column="eqp_id" property="eqpId"/>
+    </resultMap>
+    <select id="selectCompletedList" resultMap="completedMap">
+        select
+        t1.process_instance_id,t1.reason,t1.create_time,t2.eqp_id
+        from bpm_device_repair t1
+        inner join
+        bpm_device_repair_module_relation t2
+        on
+        t1.id = t2.device_repair_id
+        where
+        wrap_result = #{wrapResult}
+        and bpm_process_tree_id = #{treeId}
+        and eqp_id = #{eqpId}
+        and t1.deleted = 0
+        and t2.deleted = 0
+        order by create_time desc
+    </select>
+</mapper>
